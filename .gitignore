@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.m
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Streamlit secrets (NEVER commit these)
+.streamlit/secrets.toml
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log

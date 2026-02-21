@@ -1,0 +1,226 @@
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+
+/* ── TOPS Header ── */
+.tops-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.tops-header .gradient-text {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.header-sub {
+    text-align: center;
+    font-size: 1.05rem;
+    color: #1a237e;
+    font-weight: 600;
+    margin-top: 2px;
+    margin-bottom: 20px;
+    letter-spacing: 0.02em;
+    opacity: 0.85;
+}
+
+/* ── Sidebar labels ── */
+.sidebar-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 12px;
+    margin-top: 4px;
+}
+
+.sidebar-section {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 6px;
+    margin-top: 2px;
+}
+
+/* ── Section labels (main content) ── */
+.section-label {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 6px;
+    margin-top: 4px;
+}
+
+/* ── Ocean Wave Animation ── */
+@keyframes oceanWave {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ── App Background ── */
+.stApp {
+    background: linear-gradient(135deg, #e1f5fe, #b3e5fc, #81d4fa, #e1f5fe);
+    background-size: 400% 400%;
+    animation: oceanWave 18s ease infinite;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Remove default white Streamlit header ── */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* ── Sidebar glassmorphism ── */
+section[data-testid="stSidebar"] {
+    background: rgba(255, 255, 255, 0.80);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ── Metric cards glassmorphism ── */
+div[data-testid="metric-container"] {
+    background: rgba(255, 255, 255, 0.80) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-radius: 14px !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    box-shadow: 0 4px 20px rgba(1, 87, 155, 0.12) !important;
+    padding: 18px 24px !important;
+}
+
+div[data-testid="metric-container"] label {
+    color: #1a237e !important;
+    font-weight: 700 !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+div[data-testid="stMetricValue"]>div {
+    color: #0288d1 !important;
+    font-weight: 900 !important;
+    font-size: 2.2rem !important;
+}
+
+/* ── Main content blocks ── */
+div[data-testid="stVerticalBlock"]>div>div[data-testid="stVerticalBlock"] {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 14px;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ── File uploader styling ── */
+div[data-testid="stFileUploader"] {
+    background: rgba(255, 255, 255, 0.80) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 14px !important;
+    border: 2px dashed #0288d1 !important;
+    padding: 10px !important;
+}
+
+/* ── Primary button ── */
+div[data-testid="stButton"]>button[kind="primary"] {
+    background: linear-gradient(90deg, #1a237e, #0288d1) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 0.75rem 2rem !important;
+    box-shadow: 0 4px 15px rgba(2, 136, 209, 0.4) !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+div[data-testid="stButton"]>button[kind="primary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(2, 136, 209, 0.5) !important;
+}
+
+/* ── Gradient heading ── */
+.gradient-text {
+    background: linear-gradient(90deg, #1a237e 0%, #0288d1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 6px;
+    line-height: 1.3;
+}
+
+/* ── Live Execution Terminal ── */
+.terminal-logger {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+    padding: 16px 20px;
+    border-radius: 10px;
+    max-height: 320px;
+    min-height: 180px;
+    overflow-y: auto;
+    border: 1px solid #30363d;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.terminal-line {
+    margin-bottom: 2px;
+}
+
+.terminal-timestamp {
+    color: #58a6ff;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.terminal-success {
+    color: #3fb950;
+    font-weight: 600;
+}
+
+.terminal-error {
+    color: #f85149;
+    font-weight: 600;
+}
+
+.terminal-warning {
+    color: #d29922;
+    font-weight: 600;
+}
+
+.terminal-info {
+    color: #e6edf3;
+}
+
+/* ── Headings ── */
+h1,
+h2,
+h3,
+h4 {
+    color: #1a237e;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Dividers ── */
+hr {
+    border-color: rgba(2, 136, 209, 0.25) !important;
+}
